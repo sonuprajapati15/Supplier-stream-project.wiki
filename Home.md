@@ -193,6 +193,8 @@ gRPC | Low | ✔️ Strong | Good | ❌ No (uses HTTP/2) | ✅ TLS | ❌ Complex
 * Parses and decodes Base64 messages.
 * Renders each set of flights in carousel/grid.
 
+<p><img src="https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/diagram.png>, alt="daigram</p>
+
 ---
 
 ## 🔃 Sequence Diagram
