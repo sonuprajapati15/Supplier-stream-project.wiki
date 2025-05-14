@@ -302,3 +302,32 @@ sequenceDiagram
 * Backpressure-aware `Flux` pipelines.
 * Cache static vendor data (if possible).
 
+---
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Great! Here's a comprehensive <strong>language-wise comparison</strong> for implementing each component of the <strong>secure SSE-based flight data streaming system</strong>, focusing on <strong>performance, scalability, development speed, ecosystem, and maintainability</strong>.</p>
+<hr>
+<h2>🔧 System Components Overview</h2>
+<ol>
+<li>
+<p><strong>UI Service (Frontend)</strong></p>
+</li>
+<li>
+<p><strong>Stream Backend API (SSE)</strong></p>
+</li>
+<li>
+<p><strong>Vendor Services (Slow, Paginated APIs)</strong></p>
+</li>
+<li>
+<p><strong>Streaming Executor (Data Merger, Encryption, Async Logic)</strong></p>
+</li>
+<li>
+<p><strong>Infrastructure &amp; Deployment (Containerization, CI/CD, Monitoring)</strong></p>
+</li>
+</ol>
+<hr>
+<h2>🔤 Language Comparison for Each Component</h2>
+
+<p><img src="https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20124355.jpg" alt="diagram"></p>
+<p><img src="https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20124443.jpg" alt="diagram"></p>
