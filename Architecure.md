@@ -5,6 +5,9 @@
 <h2>✅ Functional Requirements</h2>
 <ol>
 <li>
+<p>Assuming we have support to get data from the vendor based on sorting criteria's e.g. fare, type etc.</p>
+</li>
+<li>
 <p>Real-time streaming of flight data to the UI.</p>
 </li>
 <li>
