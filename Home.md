@@ -1,6 +1,21 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p> Here's a detailed breakdown and recommendation set to design your secure, real-time, and scalable SSE-based flight streaming architecture:</p>
+<!--StartFragment--><html><head></head><body><p> Here's a detailed breakdown and recommendation set to design your secure, real-time, and scalable SSE-based streaming architecture:</p>
+<p> Taken Flight listing example as flight multiple vendors have multiple carries have diff latencies as well </p>
+<p> You can apply this to any application where you want to apply SSE</p>
+
+----
+# DEMO VIDESO
+
+[![[Mock Vendors App](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20135430.jpg)](https://www.youtube.com/watch?v=-5AWVConj8c)
+[![[Streaming App UI + BACKEND demo](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20135633.jpg)](https://www.youtube.com/watch?v=d4lsNudfkPY)
+
+
+
+
+---
+
+
 <hr>
 <h2>✅ Functional Requirements</h2>
 <ol>
