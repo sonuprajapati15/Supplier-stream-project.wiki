@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Great! Here's a detailed breakdown and recommendation set to design your secure, real-time, and scalable SSE-based flight streaming architecture:</p>
+<!--StartFragment--><html><head></head><body><p> Here's a detailed breakdown and recommendation set to design your secure, real-time, and scalable SSE-based flight streaming architecture:</p>
 <hr>
 <h2>✅ Functional Requirements</h2>
 <ol>
@@ -193,6 +193,9 @@ gRPC | Low | ✔️ Strong | Good | ❌ No (uses HTTP/2) | ✅ TLS | ❌ Complex
 ---
 
 ## 🔃 Sequence Diagram
+
+
+<p><img src="https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20114327.jpg" alt="diagram"></p>
 
 ```mermaid
 sequenceDiagram
