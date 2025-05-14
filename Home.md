@@ -158,7 +158,7 @@ gRPC | Low | ✔️ Strong | Good | ❌ No (uses HTTP/2) | ✅ TLS | ❌ Complex
   * Token-based or mTLS client verification.
 
 🔗 Diagram tool: 
-[System Daigram](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/ChatGPT%20Image%20May%2014%2C%202025%2C%2011_24_34%20AM.png)
+<p><img src="https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/ChatGPT%20Image%20May%2014%2C%202025%2C%2011_24_34%20AM.png" alt="Session-Based Authentication Flow"></p>
 
 * UI ↔ StreamController (Java)
 * StreamController ⇆ VendorCaller1/2 (async)
