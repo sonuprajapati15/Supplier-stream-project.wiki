@@ -96,8 +96,7 @@ gRPC | Low | ✔️ Strong | Good | ❌ No (uses HTTP/2) | ✅ TLS | ❌ Complex
 </ul>
 <p>Let me know what you'd like to tackle next.</p></body></html><!--EndFragment-->
 </body>
-</html>Great! Here's a detailed breakdown and recommendation set to design your secure, real-time, and scalable SSE-based flight streaming architecture:
-
+</html>
 ---
 
 ## ✅ Functional Requirements
@@ -158,7 +157,8 @@ gRPC | Low | ✔️ Strong | Good | ❌ No (uses HTTP/2) | ✅ TLS | ❌ Complex
   * TLS (HTTPS), API gateway (e.g., Kong, Istio).
   * Token-based or mTLS client verification.
 
-🔗 Diagram tool: Use [[Whimsical](https://whimsical.com/)](https://whimsical.com) to design an animated flow:
+🔗 Diagram tool: 
+[System Daigram](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/ChatGPT%20Image%20May%2014%2C%202025%2C%2011_24_34%20AM.png)
 
 * UI ↔ StreamController (Java)
 * StreamController ⇆ VendorCaller1/2 (async)
