@@ -306,7 +306,7 @@ sequenceDiagram
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Great! Here's a comprehensive <strong>language-wise comparison</strong> for implementing each component of the <strong>secure SSE-based flight data streaming system</strong>, focusing on <strong>performance, scalability, development speed, ecosystem, and maintainability</strong>.</p>
+<!--StartFragment--><html><head></head><body><p>Here's a comprehensive <strong>language-wise comparison</strong> for implementing each component of the <strong>secure SSE-based flight data streaming system</strong>, focusing on <strong>performance, scalability, development speed, ecosystem, and maintainability</strong>.</p>
 <hr>
 <h2>🔧 System Components Overview</h2>
 <ol>
