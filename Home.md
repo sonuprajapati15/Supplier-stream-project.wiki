@@ -7,8 +7,7 @@
 ----
 # DEMO VIDESO
 
-[![Mock Vendors App](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20135430.jpg)](https://www.youtube.com/watch?v=-5AWVConj8c)
-[![Streaming App UI + BACKEND demo](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-14%20135633.jpg)](https://www.youtube.com/watch?v=d4lsNudfkPY)
+[![Mock Vendors App](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-26%20181550.jpg)](https://www.youtube.com/watch?v=qukJIgdNkVk&t=17s)
 
 
 
