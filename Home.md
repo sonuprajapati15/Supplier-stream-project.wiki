@@ -10,6 +10,37 @@
 [![Mock Vendors App](https://github.com/sonuprajapati15/Supplier-stream-project/blob/main/Screenshot%202025-05-26%20181550.jpg)](https://www.youtube.com/watch?v=qukJIgdNkVk&t=17s)
 
 
+```mermaid
+sequenceDiagram
+    participant Client as 🧑‍💻 Client
+    participant Servlet as 🕸️ Servlet
+    participant Services as ⚙️ Services
+    participant DB as 🗄️ DB
+
+    Client->>Servlet: HTTP Request
+    Servlet->>Services: Service Call
+    Services->>DB: Query
+    DB-->>Services: Data
+    Services-->>Servlet: Response
+    Servlet-->>Client: HTTP Response
+```
+
+```mermaid
+sequenceDiagram
+    participant Client as 🧑‍💻 Client
+    participant Servlet as 🕸️ Servlet (SSE)
+    participant Services as ⚙️ Services
+    participant DB as 🗄️ DB
+
+    Client->>Servlet: HTTP Request (SSE Subscribe)
+    Servlet->>Services: Service Call
+    Services->>DB: Query
+    DB-->>Services: Data
+    Services-->>Servlet: Push Event
+    Servlet-->>Client: SSE Event Stream
+    Services-->>Servlet: EOL
+    Servlet-->>Client: push Event as EOL
+```
 
 
 ---
